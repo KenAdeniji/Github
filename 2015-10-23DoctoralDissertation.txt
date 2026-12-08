@@ -4189,6 +4189,26 @@ Biblical generation - 40 Biblical years
 |                 | while           |                 |                 |
 |                 | sleeping.</td>  |                 |                 |
 |                 | </tr>           |                 |                 |
+|                 | <tr>            |                 |                 |
+|                 | <td>2026-12-0   |                 |                 |
+|                 | 8T06:29:00</td> |                 |                 |
+|                 | <td>Ninety      |                 |                 |
+|                 | percent of      |                 |                 |
+|                 | ... them have   |                 |                 |
+|                 | ... work        |                 |                 |
+|                 | doing.</td>     |                 |                 |
+|                 | <td>For         |                 |                 |
+|                 | 2026-12-08 at   |                 |                 |
+|                 | 00:00:00 UTC,   |                 |                 |
+|                 | the Unix        |                 |                 |
+|                 | epoch           |                 |                 |
+|                 | timestamp is    |                 |                 |
+|                 | 1796688000      |                 |                 |
+|                 | seconds (or     |                 |                 |
+|                 | 1796688000000   |                 |                 |
+|                 | mill            |                 |                 |
+|                 | iseconds).</td> |                 |                 |
+|                 | </tr>           |                 |                 |
 |                 | </tbody>        |                 |                 |
 |                 | </table>        |                 |                 |
 +-----------------+-----------------+-----------------+-----------------+
