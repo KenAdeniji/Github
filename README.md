@@ -3,7 +3,7 @@
 <a href="KenAdenijiResume.html">Resume</a><br>
 <a href="2026-11-17ContactUs.html">Contact us</a><br>
 <a href="2025-10-20KenAdenijiResume.mp3">Resume.mp3</a><br>
-<a href="http://github.com/KenAdeniji/Github/blob/master/BibleBook.ipynb">BibleBook.ipynb</a><br>
+<a href="http://colab.research.google.com/github/KenAdeniji/Github/blob/master/BibleBook.ipynb">BibleBook.ipynb</a><br>
 <a href="2026-11-10WhatIHaveAsAPeriod.html">2026-11-10 What I have as a period</a><br>
 <a href="2026-11-06T1200Chapter14Verse9_Chapter14Verse7_CSV_Fetch.html">2026-11-06 Chapter 14 Verse 9, Chapter 14 Verse 7 CSV Fetch</a><br>
 <a href="2026-07-24T1910AlphabetSequenceStub.html">Alphabet Sequence</a><br>
