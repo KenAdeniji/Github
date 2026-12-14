@@ -3822,7 +3822,7 @@ Biblical generation - 40 Biblical years
     contactid="18977" hiswordid="171311"
     url="apnews.com/article/dianna-russini-athletic-mike-vrabel-d904f700ebb7d0a86b954b07370cfb69?utm_source=firefox-newtab-en-us"}
 
-``` {#ping dated="2026-12-12T00:00:00" interpret="APIPA (Automatic Private IP Addressing). (It can also refer to ARPIPA Refrigeración, a Mexican manufacturer of ice chests and thermal storage equipment in Tonalá, Jalisco.)" dns="" stands="" for="" system—it="" acts="" like="" the="" internet's="" phone="" book="" by="" translating="" human-readable="" domain="" names="" example.com)="" into="" machine-readable="" ip="" addresses="" (like="" 192.0.2.44)="" that="" computers="" use="" to="" find="" each="" other.="" a="" ipv4="" aaaa="" ipv6="" address.="" cname="" canonical="" name.="" mx="" mail="" exchange.="" txt="" record,="" verification="" or="" e-mail="" authentication.\"=""}
+``` {#ping dated="2026-12-12T00:00:00" interpret="APIPA (Automatic Private IP Addressing). (It can also refer to ARPIPA Refrigeración, a Mexican manufacturer of ice chests and thermal storage equipment in Tonalá, Jalisco.)" stands="" for="" system—it="" acts="" like="" the="" internet's="" phone="" book="" by="" translating="" human-readable="" domain="" names="" example.com)="" into="" machine-readable="" ip="" addresses="" (like="" 192.0.2.44)="" that="" computers="" use="" to="" find="" each="" other.="" a="" ipv4="" aaaa="" ipv6="" address.="" cname="" canonical="" name.="" mx="" mail="" exchange.="" txt="" record,="" verification="" or="" e-mail="" authentication.="" dns="" propagation,="" change="" latency.\"=""}
 ping www.JesusInTheLamb.com
 
 Pinging JesusInTheLamb.com [192.0.78.25] with 32 bytes of data:
@@ -3856,6 +3856,19 @@ over a maximum of 30 hops:
 
 Trace complete.
 ```
+
+  Word               Service   Judgment                                              Scripture Reference
+  ------------------ --------- ----------------------------------------------------- ----------------------------------
+  Sun, Moon, stars   Sign      Neither shall ye use enchantment, nor observe times   Genesis 1:14-19, Leviticus 19:26
+
+  : 2026-12-13T15:58:00 [What did He distance from my use \... what did
+  He distance from His
+  use?](https://kenadeniji.github.io/Github/2026-07-24T1910AlphabetSequenceStub.html?word=What%20did%20He%20distance%20from%20my%20use%20...%20what%20did%20He%20distance%20from%20His%20use%3F){dated="2026-12-13T15:58:00"
+  contactid="13350" hiswordid="172131"
+  location="Milk & Honey Cafe, men's restroom, toilet."}\
+  Amy Hsueh Tm of Milk & Honey Cafe asked me if I wanted to order? The
+  word came in the men\'s restroom, toilet. The words, service judgment,
+  came when I heard a knock on the door.
 
   ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
   Word                    Hindi                                                                                                                                                                                                                                                                                                                                        Hispanic
