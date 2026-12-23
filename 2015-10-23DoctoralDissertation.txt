@@ -12046,6 +12046,21 @@ of Fremont Boulevard and Enea Court, I thought of Entity Framework, Data
 First versus (VS) Code First \... word first versus (VS) code first,
 date computation tables, dates versus (VS) result first.
 
+#### Semantics of UML {#UnifiedModelingLanguage(UML)SemanticsOfUML dated="2026-12-23T08:40:00"}
+
+For example, at Daigaku Honyaku Center (DHC), the author migrated a
+clean-room implementation from OMatePro, a FoxPro fifth-generation
+programming language (5GL) application, to Microsoft C# ASP.NET. The
+initial task of the author was to allow the customer service operators
+to fill out a customer identification query, and list the top 2000
+customers that meet the conditions specified, facilitate the update and
+maintenance of customer information, and proceed to sales conversion.
+
+1.  Classifiers: The Cust table and its columns are the focus.
+2.  Events: Observe changes of values to a set of columns.
+3.  Behaviors: The customer search will trigger when the value of a
+    combination of each set of filtered columns changes.
+
 #### Common Structure {#UnifiedModelingLanguage(UML)CommonStructure dated="2023-03-11T13:13:00"}
 
 UML composes elements and relationships as in its predecessor
