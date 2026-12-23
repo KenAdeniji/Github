@@ -12006,12 +12006,8 @@ optimization (SEO).
 
 #### Conformance {#UnifiedModelingLanguage(UML)Conformance dated="2026-12-22T14:10:00"}
 
-##### Abstract syntax conformance {#UnifiedModelingLanguage(UML)AbstractSyntaxConformance dated="2026-12-22T14:11:00"}
-
-2026-12-22T14:22:00 A tool must facilitate the creation of a UML
-metamodel which consists of structures and rules. For example, a class
-model must support the specification of a class name, properties, and
-related cardinalities.\
+2026-12-22T14:22:00 For example, a class model must support the
+specification of a class name, properties, and related cardinalities.\
 2026-12-22T14:30:00 How does this \... differ from an entity
 relationship diagram (ERD)?\
 2026-12-22T22:38:00 [Information
