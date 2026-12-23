@@ -12061,6 +12061,28 @@ maintenance of customer information, and proceed to sales conversion.
 3.  Behaviors: The customer search will trigger when the value of a
     combination of each set of filtered columns changes.
 
+##### Stable and Transient Behavioral Semantics {#UnifiedModelingLanguage(UML)StableAndTransientBehavioralSemantics dated="2026-12-23T14:05:00"}
+
+###### Operation behaviors {#UnifiedModelingLanguage(UML)OperationBehaviors dated="2026-12-23T14:07:00"}
+
+1.  The REST (Representational State Transfer) HTTP method to map
+    actions for GET (read) for the customer static class method is to
+    read all the records with distinguished columns which meet a user
+    criterion into the user-interface for the customers query and list.
+2.  The customer get instance class method will select modifiable
+    columns for a particular customer.
+3.  The customer post (create) instance class method should support a
+    customer insert. The author did not implement this functionality.
+4.  The customer PUT (replace/upsert) instance class method should
+    support a customer update.
+5.  The customer PATCH (partial update) instance class method should
+    only support write changes when keeping tracking of intent to alter.
+    The Microsoft C# table events detect value changes (ColumnChanged &
+    ColumnChanging).
+6.  The customer DELETE (remove) instance class method is not
+    operational. The active toggle bit. Suffice as a settable column for
+    expiries.
+
 #### Common Structure {#UnifiedModelingLanguage(UML)CommonStructure dated="2023-03-11T13:13:00"}
 
 UML composes elements and relationships as in its predecessor

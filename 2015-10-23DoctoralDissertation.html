@@ -18242,6 +18242,19 @@ When you see an example... <time datetime="2025-10-28T03:51:00">2025-10-28T03:51
 				<li>Behaviors: The customer search will trigger when the value of a combination of each set of filtered columns changes.</li>
 			</ol>
 			
+			<h5 id="UnifiedModelingLanguage(UML)StableAndTransientBehavioralSemantics" data-dated="2026-12-23T14:05:00">Stable and Transient Behavioral Semantics</h5>
+			
+			<h6 id="UnifiedModelingLanguage(UML)OperationBehaviors" data-dated="2026-12-23T14:07:00">Operation behaviors</h6>
+			
+			<ol data-dated="2026-12-23T14:09:00">
+				<li data-dated="2026-12-23T14:13:00">The REST (Representational State Transfer) HTTP method to map actions for GET (read) for the customer static class method is to read all the records with distinguished columns which meet a user criterion into the user-interface for the customers query and list.</li>
+				<li data-dated="2026-12-23T14:25:00">The customer get instance class method will select modifiable columns for a particular customer.</li>
+				<li data-dated="2026-12-23T14:34:00">The customer post (create) instance class method should support a customer insert. The author did not implement this functionality.</li>
+				<li data-dated="2026-12-23T14:39:00">The customer PUT (replace/upsert) instance class method should support a customer update.</li>
+				<li data-dated="2026-12-23T14:41:00">The customer PATCH (partial update) instance class method should only support write changes when keeping tracking of intent to alter. The Microsoft C# table events detect value changes (ColumnChanged & ColumnChanging).</li>
+				<li data-dated="2026-12-23T14:54:00">The customer DELETE (remove) instance class method is not operational. The active toggle bit. Suffice as a settable column for expiries.</li>
+			</ol>
+									
 			<h4 id="UnifiedModelingLanguage(UML)CommonStructure" data-dated="2023-03-11T13:13:00">Common Structure</h4>
 
 			<p data-dated="2023-03-11T13:17:00">
