@@ -3857,6 +3857,19 @@ over a maximum of 30 hops:
 Trace complete.
 ```
 
+### 2026-12-24T05:12:00 [He expected them to calculate \... count](https://kenadeniji.github.io/Github/2026-07-24T1910AlphabetSequenceStub.html?word=He%20expected%20them%20to%20calculate%20...%20count.){dated="2026-12-24T05:12:00"} (Genesis 1). 2026-12-24T05:28:00 God counted \... the days \... of His creation. {#HeExpectedThemToCalculateCount dated="2026-12-24T05:12:00"}
+
+1.  From the 1st day \... until the 7th day, rest, which we know as the
+    Sabbath.
+2.  Sabbathical year, and the year of Jubilee, fallow, rest for the
+    ground.
+3.  The season is traditionally 3 months, but in the case of Moses, it
+    is also the break-down of his age (Hebrews 11:23-29).
+4.  Passover, the religious calendar instituted by God (Exodus 12:6;
+    Leviticus 23:5).
+5.  Anniversary (Numbers 9:2).
+6.  Circumcision (Genesis 17:12).
+
 > ### 2026-12-16T22:03:00 Designing databases for performance {#DesigningDatabasesForPerformance dated="2026-12-16T22:03:00"}
 >
 > 1.  2026-12-17T13:04:00 For the HisWord table, the surrogate identity
