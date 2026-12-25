@@ -28,11 +28,19 @@ GO
 ALTER TABLE [dbo].[NumberOrder] ADD  CONSTRAINT [DF_NumberOrder_Dated]  DEFAULT (getdate()) FOR [Dated]
 GO
 
+INSERT INTO NumberOrder (ScriptureReference, Referrer, SacredText) VALUES('Matthew 3:5', NULL, NULL)
+INSERT INTO NumberOrder (ScriptureReference, Referrer, SacredText) VALUES('Matthew 3:10', 'Matthew 3:10-12', NULL)
+INSERT INTO NumberOrder (ScriptureReference, Referrer, SacredText) VALUES('Matthew 4:11', 'Luke 4:13', 'For a season')
+INSERT INTO NumberOrder (ScriptureReference, Referrer, SacredText) VALUES('Matthew 3:2', 'Matthew 4:17', 'Repent')
+INSERT INTO NumberOrder (ScriptureReference, Referrer, SacredText) VALUES('Matthew 4:18', 'Matthew 4:18-22', NULL)
+INSERT INTO NumberOrder (ScriptureReference, Referrer, SacredText) VALUES('Matthew 4:25', 'Deuteronomy 3:25, Joshua 3:17, Matthew 4:15, John 10:40', 'Beyond Jordan')
+GO
+
 DECLARE @HTML NVARCHAR(MAX);
 
 SET @HTML = 
     N'<table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse;">' +
-    N'<caption>Model ... explain</caption>' +
+    N'<caption>Model ... explain <a href="http://soundcloud.com/6640/66-40-c4543_chuck-missler-romans-10_1-15-43">http://soundcloud.com/6640/66-40-c4543_chuck-missler-romans-10_1-15-43</a> </caption>' +
     N'<thead><tr>' +
     N'<th>NumberOrderID</th>' +
     N'<th>Dated</th>' +
