@@ -31,6 +31,7 @@
 <a href="2026-06-06T1116Generate_Series().html">2026-06-06T1116 Generate Series</a><br>
 <a href="2026-06-06T1802Greatest()_Least().html">2026-06-06T1802 Greatest Least</a><br>
 <a href="2026-01-22T1955UnifiedModelingLanguageCreation.js">2026-01-22T1955UnifiedModelingLanguageCreation.js</a><br>
+<a href="2026-12-30DocumentObjectModelDOM_-_ParseHTML.html">Parse HTML</a><br>
 <a href="2026-05-03T1842DocumentObjectModelDOMTheGreatestLength_ToggleDisplay.html">The Greatest Length. Toggle Display</a><br>
 <a href="2026-05-06T1028DocumentObjectModelDOMConvertOrderedlistNumberingType.html">Convert Ordered List Numbering Type</a><br>
 <a href="2026-05-10DocumentObjectModelDOMDoSelectOnData-attributeData-keyData-value.html">2026-05-10 Do select on data-attribute data-key data-value</a><br>
